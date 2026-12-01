@@ -1,0 +1,13 @@
+Carga com 1 réplica(s), repetição 1/3
+{"replicas": 1, "run": 1, "success": true, "messages_per_second": 2318.53, "delivery_p95_ms": 124.04, "ack_p95_ms": 75.23, "missing": 0, "distribution": "{\"chat-1\": 100}"}
+Carga com 2 réplica(s), repetição 1/3
+{"replicas": 2, "run": 1, "success": true, "messages_per_second": 2378.51, "delivery_p95_ms": 67.23, "ack_p95_ms": 69.97, "missing": 0, "distribution": "{\"chat-1\": 50, \"chat-2\": 50}"}
+Carga com 2 réplica(s), repetição 2/3
+{"replicas": 2, "run": 2, "success": true, "messages_per_second": 2416.14, "delivery_p95_ms": 91.44, "ack_p95_ms": 95.22, "missing": 0, "distribution": "{\"chat-1\": 50, \"chat-2\": 50}"}
+Carga com 1 réplica(s), repetição 2/3
+{"replicas": 1, "run": 2, "success": true, "messages_per_second": 2183.36, "delivery_p95_ms": 98.81, "ack_p95_ms": 86.44, "missing": 0, "distribution": "{\"chat-1\": 100}"}
+Carga com 1 réplica(s), repetição 3/3
+{"replicas": 1, "run": 3, "success": true, "messages_per_second": 2255.26, "delivery_p95_ms": 97.63, "ack_p95_ms": 71.44, "missing": 0, "distribution": "{\"chat-1\": 100}"}
+Carga com 2 réplica(s), repetição 3/3
+{"replicas": 2, "run": 3, "success": true, "messages_per_second": 2270.65, "delivery_p95_ms": 91.64, "ack_p95_ms": 93.99, "missing": 0, "distribution": "{\"chat-1\": 50, \"chat-2\": 50}"}
+Experimento concluído: resultados/verificacao_local/carga

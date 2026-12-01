@@ -1,0 +1,48 @@
+{
+  "timestamp_utc": "2026-11-29T23:10:15.744147+00:00",
+  "environment": {
+    "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "aiohttp": "3.14.5"
+  },
+  "users": 100,
+  "groups": 20,
+  "members_per_group": 5,
+  "messages_per_user": 5,
+  "active_websockets_at_barrier": 100,
+  "websocket_distribution": {
+    "chat-1": 50,
+    "chat-2": 50
+  },
+  "login_distribution": {
+    "auth-1": 50,
+    "auth-2": 50
+  },
+  "messages_expected": 500,
+  "messages_acknowledged": 500,
+  "messages_persisted": 500,
+  "deliveries_expected": 2500,
+  "deliveries_received": 2500,
+  "missing_deliveries": 0,
+  "unexpected_deliveries": 0,
+  "duplicate_deliveries": 0,
+  "errors": [],
+  "ack_duration_seconds": 0.2202,
+  "delivery_duration_seconds": 0.241,
+  "messages_per_second": 2270.65,
+  "ack_ms": {
+    "median": 32.08,
+    "p95": 93.99
+  },
+  "delivery_ms": {
+    "median": 30.61,
+    "p95": 91.64
+  },
+  "login_ms": {
+    "median": 537.68,
+    "p95": 990.73
+  },
+  "success": true,
+  "chat_replicas": 2,
+  "run": 3
+}

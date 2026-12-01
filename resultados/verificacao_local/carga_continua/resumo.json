@@ -1,0 +1,27 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "logical_cpus": 9
+  },
+  "same_host": true,
+  "rows": [
+    {
+      "replicas": 2,
+      "run": 1,
+      "success": true,
+      "messages_per_second": 472.17,
+      "delivery_p95_ms": 22.93,
+      "ack_p95_ms": 22.04,
+      "missing": 0,
+      "distribution": "{\"chat-1\": 50, \"chat-2\": 50}"
+    }
+  ],
+  "aggregates": {
+    "2": {
+      "throughput_mean": 472.17,
+      "throughput_stdev": 0,
+      "delivery_p95_mean_ms": 22.93
+    }
+  }
+}

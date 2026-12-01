@@ -1,0 +1,13 @@
+test_auth_and_privacy (test_integration.IntegrationTests.test_auth_and_privacy) ... ok
+test_group_fanout_and_html_as_text (test_integration.IntegrationTests.test_group_fanout_and_html_as_text) ... ok
+test_history_survives_store_restart (test_integration.IntegrationTests.test_history_survives_store_restart) ... ok
+test_invalid_websocket_and_origin (test_integration.IntegrationTests.test_invalid_websocket_and_origin) ... ok
+test_private_realtime_across_replicas_and_idempotency (test_integration.IntegrationTests.test_private_realtime_across_replicas_and_idempotency) ... ok
+test_simultaneous_auth_and_chat_failure (test_integration.IntegrationTests.test_simultaneous_auth_and_chat_failure) ... 
+Reconexão e envio após falha de duas réplicas em 1.375s
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 46.423s
+
+OK

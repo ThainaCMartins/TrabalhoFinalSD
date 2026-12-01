@@ -1,0 +1,3 @@
+Carga com 2 réplica(s), repetição 1/1
+{"replicas": 2, "run": 1, "success": true, "messages_per_second": 472.17, "delivery_p95_ms": 22.93, "ack_p95_ms": 22.04, "missing": 0, "distribution": "{\"chat-1\": 50, \"chat-2\": 50}"}
+Experimento concluído: resultados/verificacao_local/carga_continua

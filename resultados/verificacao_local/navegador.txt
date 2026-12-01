@@ -1,0 +1,1 @@
+A execução em navegador real não foi concluída neste ambiente. Consulte interface_status.json. O roteiro e o script de teste estão incluídos. Não há resultado de sucesso de navegador a atribuir ao sistema.

@@ -1,0 +1,82 @@
+{
+  "environment": {
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "python": "3.12.14",
+    "logical_cpus": 9
+  },
+  "same_host": true,
+  "rows": [
+    {
+      "replicas": 1,
+      "run": 1,
+      "success": true,
+      "messages_per_second": 2318.53,
+      "delivery_p95_ms": 124.04,
+      "ack_p95_ms": 75.23,
+      "missing": 0,
+      "distribution": "{\"chat-1\": 100}"
+    },
+    {
+      "replicas": 2,
+      "run": 1,
+      "success": true,
+      "messages_per_second": 2378.51,
+      "delivery_p95_ms": 67.23,
+      "ack_p95_ms": 69.97,
+      "missing": 0,
+      "distribution": "{\"chat-1\": 50, \"chat-2\": 50}"
+    },
+    {
+      "replicas": 2,
+      "run": 2,
+      "success": true,
+      "messages_per_second": 2416.14,
+      "delivery_p95_ms": 91.44,
+      "ack_p95_ms": 95.22,
+      "missing": 0,
+      "distribution": "{\"chat-1\": 50, \"chat-2\": 50}"
+    },
+    {
+      "replicas": 1,
+      "run": 2,
+      "success": true,
+      "messages_per_second": 2183.36,
+      "delivery_p95_ms": 98.81,
+      "ack_p95_ms": 86.44,
+      "missing": 0,
+      "distribution": "{\"chat-1\": 100}"
+    },
+    {
+      "replicas": 1,
+      "run": 3,
+      "success": true,
+      "messages_per_second": 2255.26,
+      "delivery_p95_ms": 97.63,
+      "ack_p95_ms": 71.44,
+      "missing": 0,
+      "distribution": "{\"chat-1\": 100}"
+    },
+    {
+      "replicas": 2,
+      "run": 3,
+      "success": true,
+      "messages_per_second": 2270.65,
+      "delivery_p95_ms": 91.64,
+      "ack_p95_ms": 93.99,
+      "missing": 0,
+      "distribution": "{\"chat-1\": 50, \"chat-2\": 50}"
+    }
+  ],
+  "aggregates": {
+    "1": {
+      "throughput_mean": 2252.38,
+      "throughput_stdev": 67.63,
+      "delivery_p95_mean_ms": 106.83
+    },
+    "2": {
+      "throughput_mean": 2355.1,
+      "throughput_stdev": 75.52,
+      "delivery_p95_mean_ms": 83.44
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "unit_tests": 15,
+  "integration_tests": 6,
+  "all_backend_tests_passed": true,
+  "load_runs": 6,
+  "load_users_each": 100,
+  "load_groups_each": 20,
+  "all_load_runs_passed": true,
+  "additional_load_messages": 5000,
+  "additional_load_deliveries": 25000,
+  "frontend_http_assets": "aprovados",
+  "frontend_js_syntax": "aprovada",
+  "frontend_visual_test": "pendente no equipamento do grupo",
+  "ha_scope": "réplicas de autenticação e chat; persistência e gateway centralizados"
+}

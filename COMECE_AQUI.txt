@@ -1,0 +1,21 @@
+COMECE AQUI
+
+Sistema de chat distribuído. Trabalho final de Sistemas Distribuídos, CEFET-MG, 2026/1.
+Giovanna Laura Silva e Thainá Martins.
+
+1. O README explica instalação, execução e testes.
+2. O código fica em chatdist, web e scripts. Os testes ficam em tests.
+3. O relatório (DOCX e PDF de sete páginas) e os slides estão em docs.
+4. As evidências dos testes estão em resultados.
+
+RESULTADOS
+15 testes unitários e 6 de integração aprovados.
+6 cenários com 100 conexões simultâneas e 20 grupos, todos com as entregas esperadas.
+Carga adicional: 5.000 mensagens persistidas e 25.000 entregas verificadas.
+Falha simultânea de uma réplica de chat e uma de autenticação, com continuidade pelos nós restantes.
+Interface validada em navegador real (Chromium), com capturas em resultados/interface.
+Experimento repetido em um segundo ambiente, em resultados/segundo_ambiente.
+
+ALCANCE
+A continuidade cobre réplicas da aplicação. Banco e gateway são centralizados.
+Os resultados medidos usam processos no mesmo host e não comprovam escala linear entre máquinas.

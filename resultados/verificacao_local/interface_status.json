@@ -1,0 +1,10 @@
+{
+  "status": "pendente_no_equipamento_do_grupo",
+  "backend_tests": "15 unitários e 6 de integração aprovados",
+  "javascript_syntax": "Aprovada por node --check web/app.js",
+  "reason": "Não foi possível iniciar Chromium local: executável ausente e download indisponível. O navegador remoto está isolado do servidor local.",
+  "next_steps": [
+    "Executar scripts/testar_interface.py após instalar Playwright e Chromium no computador do grupo.",
+    "Ou seguir a demonstração funcional do docs/GUIA_DO_GRUPO.md, em contas e dispositivos diferentes."
+  ]
+}

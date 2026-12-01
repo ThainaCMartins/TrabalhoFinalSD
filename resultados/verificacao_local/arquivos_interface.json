@@ -1,0 +1,32 @@
+{
+  "success": true,
+  "http_assets": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 4380
+    },
+    {
+      "path": "/app.js",
+      "status": 200,
+      "bytes": 12004
+    },
+    {
+      "path": "/style.css",
+      "status": 200,
+      "bytes": 8638
+    },
+    {
+      "path": "/diagnostico.html",
+      "status": 200,
+      "bytes": 935
+    },
+    {
+      "path": "/diagnostico.js",
+      "status": 200,
+      "bytes": 593
+    }
+  ],
+  "javascript_referenced_ids_present": true,
+  "visual_browser_test": "pendente"
+}

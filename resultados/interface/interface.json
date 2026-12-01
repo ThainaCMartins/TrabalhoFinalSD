@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-11-30T22:47:42.366599+00:00",
+  "browser": "Chromium via Playwright",
+  "success": true,
+  "checks": [
+    "Cadastro e login de três usuários em contextos isolados",
+    "Conversa privada pela interface",
+    "Grupo e recebimento nos três usuários",
+    "HTML exibido como texto sem executar",
+    "Histórico após recarregar a página",
+    "Layout móvel sem transbordamento horizontal",
+    "Navegação móvel",
+    "Reconexão e reenvio automático com uma única mensagem persistida",
+    "Logout"
+  ],
+  "javascript_errors": []
+}

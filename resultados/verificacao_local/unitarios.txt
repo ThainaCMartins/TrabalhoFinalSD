@@ -1,0 +1,20 @@
+test_credentials_normalize_username (test_unit.CredentialsTests.test_credentials_normalize_username) ... ok
+test_invalid_hash (test_unit.CredentialsTests.test_invalid_hash) ... ok
+test_password_hash_and_salt (test_unit.CredentialsTests.test_password_hash_and_salt) ... ok
+test_reject_short_password_and_invalid_login (test_unit.CredentialsTests.test_reject_short_password_and_invalid_login) ... ok
+test_cursor_pagination_has_no_gaps (test_unit.RepositoryTests.test_cursor_pagination_has_no_gaps) ... ok
+test_group_persists_name_and_participants (test_unit.RepositoryTests.test_group_persists_name_and_participants) ... ok
+test_idempotency_prevents_duplicate (test_unit.RepositoryTests.test_idempotency_prevents_duplicate) ... ok
+test_idempotency_rejects_changed_body (test_unit.RepositoryTests.test_idempotency_rejects_changed_body) ... ok
+test_invalid_group_rolls_back (test_unit.RepositoryTests.test_invalid_group_rolls_back) ... ok
+test_invalid_message_does_not_emit_event (test_unit.RepositoryTests.test_invalid_message_does_not_emit_event) ... ok
+test_message_and_event_are_persistent (test_unit.RepositoryTests.test_message_and_event_are_persistent) ... ok
+test_non_member_cannot_read_or_send (test_unit.RepositoryTests.test_non_member_cannot_read_or_send) ... ok
+test_private_is_unique_for_pair (test_unit.RepositoryTests.test_private_is_unique_for_pair) ... ok
+test_private_rejects_self (test_unit.RepositoryTests.test_private_rejects_self) ... ok
+test_session_expiration_and_revocation (test_unit.RepositoryTests.test_session_expiration_and_revocation) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.269s
+
+OK
